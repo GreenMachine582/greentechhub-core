@@ -5,6 +5,13 @@ version). From v0.6.0 on, entries are written by [release-please](https://github
 from conventional commits; the same notes are published as
 [GitHub Releases](https://github.com/GreenMachine582/greentechhub-core/releases).
 
+## [0.18.0](https://github.com/GreenMachine582/greentechhub-core/compare/v0.17.0...v0.18.0) (2026-11-30)
+
+
+### Features
+
+* resolve local GTH checkouts in a fixed order ([6473cc5](https://github.com/GreenMachine582/greentechhub-core/commit/6473cc5ed889db12aaa5aeb3c58a3a504166ff62))
+
 ## [0.17.0](https://github.com/GreenMachine582/greentechhub-core/compare/v0.16.0...v0.17.0) (2026-11-05)
 
 
